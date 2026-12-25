@@ -8,7 +8,7 @@ Match a person by email, phone, name, or social URL, or a company by domain, nam
 
 | Surface | Get started |
 | --- | --- |
-| REST API | `https://api.datalegion.ai` · [API reference](https://www.datalegion.ai/docs/api-reference/overview) |
+| REST API | `https://api.datalegion.ai` · [API reference](https://www.datalegion.ai/docs/api-reference/overview) · [OpenAPI description](https://www.datalegion.ai/docs/api-reference/openapi.json) |
 | MCP server | `https://api.datalegion.ai/mcp` for Claude, ChatGPT, Codex, Cursor, Gemini, and other MCP clients · [Setup](https://www.datalegion.ai/docs/integrations/mcp-server) |
 | Python SDK | `pip install datalegion` · [Docs](https://www.datalegion.ai/docs/sdks/python) |
 | Node SDK | `npm install datalegion` · [Docs](https://www.datalegion.ai/docs/sdks/node) |
